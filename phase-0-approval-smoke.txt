@@ -1,0 +1,1 @@
+SecureOps Guardian Phase 0 approval smoke. Synthetic setup artifact; no production data.
